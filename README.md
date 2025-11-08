@@ -1,0 +1,1 @@
+# arukoto_-_-_naikoto
